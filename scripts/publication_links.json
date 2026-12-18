@@ -1,0 +1,3 @@
+{
+  "_comment": "Optional extra links for automatically added papers, keyed by DOI. Example: \"10.1111/sed.12391\": [{\"text\": \"pdf\", \"url\": \"literature/my-paper.pdf\"}, {\"text\": \"movie\", \"url\": \"https://www.youtube.com/...\"}]"
+}
