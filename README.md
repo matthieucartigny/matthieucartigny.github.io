@@ -1,2 +1,2 @@
-# mattthieucartigny.github.io
+# matthieucartigny.github.io
 Personal home
