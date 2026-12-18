@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta name="robots" content="INDEX,FOLLOW" />
+	<meta name="description" content="webpage of Matthieu Cartigny" />
+	<title>sedimorph | homepage of Matthieu Cartigny</title>
+	<link href="css/styles.css" rel="stylesheet" type="text/css" media="screen">
+	<meta charset="utf-8">
+	<script src="js/slider.js"></script>
+	<script language="javascript">
+			if(document.images) {
+				overbut = new Array(); //definieren van plaatjes fotoos
+				outbut = new Array();
+				for(var i=1;i<=4;i++){
+					overbut[i]=new Image();
+					outbut[i]= new Image();
+					}
+
+				overbut[1].src="images/homeover.png";
+				outbut[1].src="images/home.png";
+
+				overbut[2].src="images/publicationsover.png";
+				outbut[2].src="images/publications.png";
+
+				overbut[3].src="images/cvover.png";
+				outbut[3].src="images/cv.png";
+				
+				overbut[4].src="images/photosover.png";
+				outbut[4].src="images/photos.png";
+				
+
+			}
+
+			function OnButton(i) {
+				if(document.images) {
+					document.images["knop"+i].src=overbut[i].src;}
+			}
+
+			function OffButton(i) {
+				if(document.images){ 
+ 					document.images["knop"+i].src=outbut[i].src;}
+			}
+	</script>
+</head>
+
+<body>
+
+
+	<div id="wrapper">
+		<div id="top">
+			<img id="logo" src="images/Logo2.png" >
+			<img id="pic" src="images/pic9_cut.jpg" align="right" width="100px">
+			<img id="homepage" src="images/homepageof350.png" >
+			<div id="navbar">
+				
+				<ul id="navbarlist">
+					<li><a href="index.html" ONMOUSEOVER="OnButton('1')" ONMOUSEOUT="OffButton('1')"> <img src="images/home.png" name="knop1" border="0"></a></li>
+					<li><a href="publications.html" ONMOUSEOVER="OnButton('2')" ONMOUSEOUT="OffButton('2')"> <img src="images/publications.png" name="knop2" border="0"></a></li>
+					<li><a href="cv.html" ONMOUSEOVER="OnButton('3')" ONMOUSEOUT="OffButton('3')"> <img src="images/cv.png" name="knop3" border="0"></a></li>
+					<li><a href="pics.html" ONMOUSEOVER="OnButton('4')" ONMOUSEOUT="OffButton('4')"> <img src="images/photos.png" name="knop4" border="0"></a></li>	
+<!--					<li> <a href="projects.html">  pictures </a></li>
+					<li> <a href="cv.html">  movies </a></li>
+					<li> <a href="pictures.html">  pictures </a></li>			
+-->				</ul>
+			</div>
+		</div> 
+		<div id="imageslider">
+	  		<div id="container">
+				<div class="controller" id="prev"></div>
+					<div id="slider">
+						<img src="images/homepage/Bute2022.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/Bute960.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/Reef960.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/Oman960.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/Antarctic960.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/BeachSouthAfrica960.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/BeachMexico960.jpg" width="960" height="200" alt="">
+						<img src="images/homepage/Mangrove960.jpg" width="960" height="200" alt="">
+					</div>
+				<div class="controller" id="next"></div>
+	  		</div>
+	  		<div id="tansbar">
+  				<img src="images/transparentstrip960.png">
+  			</div>
+		</div>
+
+		<div id="container3">
+			<br>
+		Welcome to my homepage. This webpage is intended to give you a quick overview of my scientific interests. I am an Associate Professor in the Department of Geography at Durham University. I am fascinated by dynamic processes that move sediment across the ocean floor. These processes form a key part in the working of our planet, yet they remain poorly understood as they are hidden in the deep sea. Where possible, I develop, modify and deploy technology to directly observe sediment-laden flows (such as turbidity currents and submarine landslides) on the ocean floor. If the flows are too difficult to directly measure in the field, like many of the unpredictable and highly destructive flows in submarine canyons, then I use computer models or physical experiments to reproduce the flows in my computer or laboratory. 
+			 <br> 
+			<br>
+		I am particularly interested in the geomorphology of the ocean floor. If one was to drain the oceans, then a seascape would emerge that hosts the highest peaks, the longest mountain ranges and the largest plains on our planet. Perhaps surprisingly, the ocean floor is also covered by a network of channels that strongly resemble river channels. Hundreds of kilometres long stretches of meandering channels can be traced back to canyons that are wider and deeper than any we know on land. But how do these ocean-floor rivers work? How often are these rivers active? How do these rivers contribute to sedimentary and geochemical cycles that underpin the working of our planet? Many of these rather basic questions remain unanswered. Yet, with the fast development of technology we are now living in an exciting time where such questions are becoming answerable.
+
+		
+			 
+		</div>
+		
+	  	<div id="imageslider2">
+	  		<div id="container2">
+				<div class="controller" id="prev2"></div>
+					<div id="slider2">
+						<img src="images/homepage/MooringBackDeck960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/AmphibiVehRot960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/FWD_Maroc960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/TrackvehGlacier960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/BearLodge960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/ControlRoom960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/HeronBute960.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/Ross960L.jpg" width="960" height="300" alt="">
+						<img src="images/homepage/MariaMerion960.jpg" width="960" height="300" alt="">
+					</div>
+				<div class="controller" id="next2"></div>
+	  		</div>
+		</div>
+	</div>
+</body>
+
+</html>

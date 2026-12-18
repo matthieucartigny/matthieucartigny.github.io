@@ -1,0 +1,718 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta name="robots" content="INDEX,FOLLOW" />
+	<meta name="description" content="webpage of Matthieu Cartigny" />
+	<title>sedimorph | homepage of Matthieu Cartigny</title>
+	<link href="css/styles.css" rel="stylesheet" type="text/css" media="screen">
+	<meta charset="utf-8">
+	<script src="js/slider.js"></script>
+	<script language="javascript">
+			if(document.images) {
+				overbut = new Array(); //definieren van plaatjes fotoos
+				outbut = new Array();
+				for(var i=1;i<=4;i++){
+					overbut[i]=new Image();
+					outbut[i]= new Image();
+					}
+
+				overbut[1].src="images/homeover.png";
+				outbut[1].src="images/home.png";
+
+				overbut[2].src="images/publicationsover.png";
+				outbut[2].src="images/publications.png";
+
+				overbut[3].src="images/cvover.png";
+				outbut[3].src="images/cv.png";
+
+				overbut[4].src="images/photosover.png";
+				outbut[4].src="images/photos.png";
+				
+			}
+
+			function OnButton(i) {
+				if(document.images) {
+					document.images["knop"+i].src=overbut[i].src;}
+			}
+
+			function OffButton(i) {
+				if(document.images){ 
+ 					document.images["knop"+i].src=outbut[i].src;}
+			}
+	</script>
+
+
+</head>
+
+<body>
+
+
+	<div id="wrapper">
+		<div id="top">
+			<img id="logo" src="images/Logo2.png">
+			<img id="homepage" src="images/aap.png" >
+			<div id="navbar">
+				
+				<ul id="navbarlist">
+					<li><a href="index.html" ONMOUSEOVER="OnButton('1')" ONMOUSEOUT="OffButton('1')"> <img src="images/home.png" name="knop1" border="0"></a></li>
+					<li><a href="publications.html" ONMOUSEOVER="OnButton('2')" ONMOUSEOUT="OffButton('2')"> <img src="images/publications.png" name="knop2" border="0"></a></li>
+					<li><a href="cv.html" ONMOUSEOVER="OnButton('3')" ONMOUSEOUT="OffButton('3')"> <img src="images/cv.png" name="knop3" border="0"></a></li>
+					<li><a href="pics.html" ONMOUSEOVER="OnButton('4')" ONMOUSEOUT="OffButton('4')"> <img src="images/photos.png" name="knop4" border="0"></a></li>	
+<!--					<li> <a href="projects.html">  pictures </a></li>
+					<li> <a href="cv.html">  movies </a></li>
+					<li> <a href="pictures.html">  pictures </a></li> -->
+				</ul>
+			</div>
+		</div> 
+
+
+		<div id="imageslider2">
+  			
+	  		<div id="container2">
+				<div class="controller" id="prev2"></div>
+					<div id="slider2">
+							<img src="images/cv/Vlissingen960.png" width="960" height="300" alt="">
+							<img src="images/cv/Ships960.png" width="960" height="300" alt="">
+							<img src="images/cv/Delft960.png" width="960" height="300" alt="">
+							<!-- <img src="images/cv/Leiden960.png" width="960" height="300" alt=""> -->
+							<img src="images/cv/Utrecht960.png" width="960" height="300" alt="">
+							<img src="images/cv/NOC960.png" width="960" height="300" alt="">
+							<img src="images/cv/Durham2.png" width="960" height="300" alt="">
+							
+					</div>
+				<div class="controller" id="next2"></div>
+	  		</div>
+	  		<div id="tansbar">
+  				<img src="images/transparentstrip960.png">
+  			</div>
+		</div>
+		
+		<div id="container4" > 	
+		<b><font color="white"> PROFESSIONAL HISTORY </font></b>
+ 	    <br>
+ 	    <br>
+  	    <table>
+	  	  <col width="12%">
+	  	  <col width="36%">
+	  	  <col width="24%">
+	  	  <col width="28%">
+	
+			 <tr>
+			<td>2020-present</td>
+			<td>Associate Professor</td>
+			<td><font size="-1">Durham University, UK</font></td>
+			<td><font size="-1">Geography</font></td>
+		  </tr>
+		  <tr>
+			<td>2018-2026</td>
+			<td>Royal Society Research Fellow</td>
+			<td><font size="-1">Durham University, UK</font></td>
+			<td><font size="-1">Geography</font></td>
+		  </tr>
+			<tr>
+			<td>2016-2018</td>
+			<td>Durham Research Fellow</td>
+			<td><font size="-1">Durham University, UK</font></td>
+			<td><font size="-1">Geography/Earth Sciences</font></td>
+		  </tr>
+			 <tr>
+			<td>2016-2020</td>
+			<td>Assistant Professor (research)</td>
+			<td><font size="-1">Durham University, UK</font></td>
+			<td><font size="-1">Geography/Earth Sciences</font></td>
+		  </tr>
+			<tr>
+			<td>2013-2016</td>
+			<td>Staff Scientist </td>
+			<td><font size="-1">National Oceanography Centre, UK</font></td>
+			<td><font size="-1">Marine Geosciences </font></td>
+		  </tr>
+		  <tr>
+			<td>2012-2013</td>
+			<td>Postdoctoral researcher	</td>
+			<td><font size="-1">Utrecht University, NL</font></td>
+			<td><font size="-1">Earth Sciences</font></td>
+		  </tr> 
+		  <tr>
+			<td>2007-2012</td>
+			<td><b><font color="white"> PhD 	</font> </b> Sedimentology <a href="https://dspace.library.uu.nl/handle/1874/225573"> link </a> </td>
+			<td><font size="-1">Utrecht University, NL</font></td>
+			<td><font size="-1">Earth Sciences/ Geography</font></td>
+		  </tr>
+		  <tr>
+			<td>2003-2006</td>
+			<td><b><font color="white">MSc</font></b> Offshore Engineering/Fluid Mechanics 	</td>
+			<td><font size="-1">Delft University, NL</font></td>
+			<td><font size="-1">Mechanical Engineering (cum laude)</font></td>
+		  </tr>
+		  <tr>
+			<td>2001-2003</td>
+			<td>3rd- 1st officer </td>
+			<td><font size="-1">Several companies, NL</font></td>
+			<td><font size="-1">Merchant navy & Dredging ships</font></td>
+		  </tr>
+		  <tr>
+			<td>1997-2001 </td>
+			<td><b><font color="white">BSc</font> </b>Shipping officer</td>
+			<td><font size="-1"> Maritiem Instituut De Ruyter,NL</font></td>
+			<td><font size="-1">Nautical/Engineering</font></td>
+		  </tr>
+		</table>
+			<br>
+			<br>
+			<br>
+		       <b><font color="white"> AWARDS </font></b>
+			<br>
+			<br>	    
+		<table>
+	  	  <col width="5%">
+	  	  <col width="95%">  	
+		  	<tr>
+		  		<td>2018</td>
+				<td><b><font color="white">Dorothy Hodgkin Fellow</b></font> by the Royal Society</td>
+			</tr><tr>
+		  		<td>2018</td>
+				<td><b><font color="white">Roland Goldring Award</b></font> by the British Sedimentological Research Group</td>
+			</tr>
+		  	<tr>
+		  		<td>2018</td>
+				<td><b><font color="white">Early-Career Scientist Award</b></font> by the International Association of Sedimentologists</td>
+			</tr>
+			<tr>
+		  		<td>2016</td>
+				<td><font color="white"><b>Harold Reading Medal</b></font> for De Leeuw et al., 2016, Nature Comm. by the British Sedimentological Research Group</td>
+			</tr>
+			<tr>
+		  		<td>2006</td>
+				<td><font color="white"><b>Best hydraulic engineering MSc thesis award </b></font> by the Dutch Society of Hydraulic Engineers</td>
+			</tr>		
+		</table>
+
+			<br>
+			<br>
+	    <b><font color="white"> PROJECTS </font></b>
+	    	<br>
+			<br>
+ 	    <table>
+	  	  <col width="10%">
+	  	  <col width="72%">
+	  	  <col width="18%">
+			<tr>
+		  		<td>2023-2026</td>
+				<td>First direct observations of how submarine landslides connect rivers to the ocean floor</td>
+				<td>Royal Society, PI</td>
+		  	</tr>
+			<tr>
+		  		<td>2022-2024</td>
+				<td>Sediment wave generation of the northwestern African margin</td>
+				<td>DFG, Co-I</td>
+		  	</tr>
+			<tr>
+		  		<td>2022-2023</td>
+				<td>Direct monitoring of a transition from a submarine landslide to a turbidity current</td>
+				<td>Royal Society, PI</td>
+		  	</tr>	
+				<tr>
+		  		<td>2021-2023</td>
+				<td>	
+Organic carbon burial after glacial lake outburst flood in Elliott Creek (NE/W000601/1) </td>
+				<td>NERC, Co-I</td>
+		  	</tr>
+		  	<tr>
+		  		<td>2021-2023</td>
+				<td>Erosive Dynamics of the Squillace submarine canyon</td>
+				<td>Eurofleet, Co-I</td>
+		  	</tr>
+			<tr>
+		  		<td>2019-2023</td>
+				<td>Turbidity current dynamics in transition zones</td>
+				<td>Industry, PI</td>
+		  	</tr>
+			<tr>
+		  		<td>2019-2023</td>
+				<td>Erosion by turbidity currents</td>
+				<td>Industry, Co-I</td>
+		  	</tr>
+			<tr>
+		  		<td>2018-2021</td>
+				<td>Developing a new sensor network to monitor the most destructive part of a turbidity current</td>
+				<td>Royal Society, PI</td>
+		  	</tr>
+		  	<tr>
+		  		<td>2018-2023</td>
+				<td>Turbidity currents: Initiation, Evolution and Ocean Floor Interaction</td>
+				<td>Royal Society, PI</td>
+		  	</tr>
+		  	<tr>
+		  		<td>2018-2023</td>
+				<td>Monitor active submarine flow in the Congo Canyon (NE/R001952/1)</td>
+				<td>NERC, Co-I</td>
+		  	</tr>
+		  	<tr>
+		  		<td>2017-2019</td>
+				<td>Direct monitoring submarine flows</td>
+				<td>Industry, Co-I</td>
+		  	</tr>
+		  	<tr>
+		  		<td>2016-2020</td>
+				<td>First measurements of deep-sea turbidity currents in the Congo Canyon (NE/L009358/1)</td>
+			  	<td>NERC, PI</td>
+		  	</tr>
+		  	<tr>
+				<td>2016-2018</td>
+				<td>Direct monitoring of active turbidity currents at global ‘test sites’ (NE/M017540/1) </td>
+				<td>NERC, Co-I</td>
+		  	</tr> 
+		  	<tr>
+			  	<td>2016-2017</td>
+			  	<td>Field-based calibration for turbidity current impact modelling (NE/P009190/1)</td>
+			  	<td>NERC, Co-I</td>
+		  	</tr>
+		  	<tr>
+		  		<td>2015</td>
+				<td>First measurements of turbidity currents base using CHIRP (NE/M007138/1)</td>
+			  	<td>NERC, PI</td>
+		  	</tr>
+		  	<tr>
+				<td>2014-2018</td>
+				<td> Bedform dynamics in submarine canyons </td>
+				<td> Industry, PI </td> 
+			</tr>	  	
+		  	<tr>
+				<td>2014-2017</td>
+				<td>Monitor active submarine flows in the Monterey Canyon Offshore California (	NE/K011480/1) </td>
+				<td>NERC, Co-I</td>
+	  	  	</tr>
+		  	<tr>
+		  		<td>2014</td>
+				<td>Developing tomography technique to measure sediment concentrations (NE/L008130/1)</td>
+			  	<td>NERC, PI</td>
+			</tr>
+		  	<tr>
+		  		<td>2014</td>
+				<td>Spatial variations in grounding-line proximal facies on the Antarctic Peninsula</td>
+			  	<td>Brit. Antarc. Surv, PI</td>
+			</tr>
+			<tr>
+		  		<td>2013-2017</td>
+				<td>From turbidity current process to lithofacies and system architecture</td>
+			  	<td>Industry, Co-I</td>
+			</tr>
+			<tr>
+		  		<td>2013</td>
+				<td>Bedforms dynamics in mixed cohesive/non-cohesive sediments</td>
+			  	<td>Eur. Com., Co-I</td>
+			</tr>
+			<tr>
+		  		<td>2011-2013</td>
+				<td>Sedimentary architecture of channel-lobe transitions</td>
+			  	<td>Industry, PDRA</td>
+			</tr>
+		</table>
+			<br>
+			<br>
+		       <b><font color="white"> PHD STUDENTS </font></b>
+			<br>
+			<br>	    
+		<table>
+	  	  <col width="10%">
+	  	  <col width="30%">
+	  	  <col width="60%">  	
+		  	<tr>
+				<td>2019-2024</td>
+				<td>Dr Gustavo Lobato </td>
+				<td>Morphodynamics of turbidity currents in transition zones</td>
+	  	  	</tr>
+			<tr>
+				<td>2020-2024</td>
+				<td> Dr Niall Tracey (co-supervisor)</td>
+				<td>Acoustic monitoring of seafloor scours and hazards</td>
+	  	  	</tr>
+			<tr>
+				<td>2019-2023</td>
+				<td>Sean Ruffel (co-supervisor)</td>
+				<td>Erosion by turbidity currents</td>
+	  	  	</tr>
+		</table>
+		     <!--  <b><font color="white"> FORMER PHD STUDENTS </font></b>  -->
+		<table>
+	  	  <col width="10%">
+	  	  <col width="31%">
+	  	  <col width="60%">  	
+	  	  	<tr>
+				<td>2018-2022</td>
+				<td>Dr Natasha Chapplow (co-supervisor)</td>
+				<td>Turbidity current structure and behavious from direct measurements</td>
+	  	  	</tr>
+			<tr>
+				<td>2017-2021</td>
+				<td>Dr Bello Abdulwahab (co-supervisor)</td>
+				<td>Modern of turbidity currents deposits versus turbidites in the subsurface</td>
+	  	  	</tr>
+			<tr>
+				<td>2017-2021</td>
+				<td>Dr Kate Heerema (co-supervisor)</td>
+				<td>Monitoring turbidity currents in different systems</td>
+	  	  	</tr>
+			<tr>
+				<td>2016-2021</td>
+				<td>Dr Daniela Vendettuoli (co-supervisor)</td>
+				<td>Morphodynamics of turbidity currents</td>
+	  	  	</tr>
+			<tr>
+		  		<td>2015-2019</td>
+				<td>Dr Sophie Hage </td>
+			  	<td>Bedform dynamics in Canadian fjords</td>
+			</tr>
+		  	<tr>
+		  		<td>2015-2019</td>
+				<td>Dr Zoë Roseby </td>
+			  	<td>Distribution of grounding-line proximal facies on the Antarctic Peninsula</td>
+			</tr>
+			<tr>
+		  		<td>2015-2019</td>
+				<td>Dr Jamie Hizzett </td>
+			  	<td>Turbidity currents evolution on Squamish delta</td>
+			</tr><tr>
+		  		<td>2015-2019</td>
+				<td>Dr Florian Pohl (co-supervisor)</td>
+			  	<td>Sedimentary expression of a channel-lobe transition zones</td>
+			</tr>
+	  	  	<tr>
+		  		<td>2014-2018</td>
+				<td>Dr Age Vellinga</td>
+			  	<td>Numerical study of supercritical-flow bedforms</td>
+			</tr>
+  	  		<tr>
+	  	  		<td>2014-2018</td>
+				<td>Dr Maria Azpiroz-Zabala</td>
+				<td>Turbidity currents in the Congo Canyon</td>
+	  	  	</tr>
+		  	<tr>
+				<td>2013-2017</td>
+				<td>Dr Will Symons (co-supervisor)</td>
+				<td>Sedimentary processes in submarine canyons</td>
+	  	  	</tr>
+<!--	  	  	<tr>
+				<td>2013-2017</td>
+				<td>Dr Ed Pope</td>
+				<td></td>
+	  	  	</tr> -->
+		  	<tr>
+				<td>2013-2017</td>
+				<td>Dr Jan de Leeuw (co-supervisor)</td>
+				<td>The sedimentary record of submarine channel morphodynamics</td>
+	  	  	</tr>
+		  	<tr>
+		  		<td>2013-2017</td>
+				<td>Dr Arnoud Slootman (co-supervisor)</td>
+			  	<td> Supercritical density flows on cool-water carbonate ramps</td>
+			</tr>
+		</table>
+<br>
+				       <br>
+		       <b><font color="white"> ESTEEM INDICATOR </font></b>
+			<br>
+			<br>	    
+		<table>
+	  	  <col width="5%">
+	  	  <col width="95%">  
+		    <tr>
+				<td>2025</td>
+				<td>IAS lecture "Demystifiying Turbidity currents", Czech Academy of Sciences, Prague, Czechia 	</td>
+			<tr><tr>
+				<td>2025</td>
+				<td>IAS lecture "Demystifiying Turbidity currents", Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil 	</td>
+			<tr>
+		    <tr>
+				<td>2025</td>
+				<td>IAS lecture "Demystifiying Turbidity currents", Universidade Federal do Parana, Curitiba, Brazil 	</td>
+			<tr>
+	  	    <tr>
+				<td>2025</td>
+				<td>Invited Seminar "Monitoring Turbidity currents", Technische Universität Wien, Vienna, Austria 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", University of Barcelona /& Spanish National Research Council, Barcelona, Spain 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", South China Sea Institute of Oceanology, Chinese Academy of Science, Guangzhou, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", Guangzhou Marine Geological Survey, Guangzhou, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", Tongji University, Shanghai, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", Tsinghau University, Beijing, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", Research Institute of Petroleum Exploration and Developement, Beijing, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", China University of Petroleum, Beijing, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", China University of Geosciences, Beijing, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", First Institute of Oceanography, Qingdao, China 	</td>
+			<tr>
+			<tr>
+				<td>2024</td>
+				<td>IAS lecture "Demystifying turbidity currents", Colorado School of Mines, Golden, USA 	</td>
+			<tr>
+			<tr>
+				<td>2023</td>
+				<td>IAS lecture "Demystifying turbidity currents", Indian Association of Sedimentology Annual Meeting, Annamalai University, Chidambaran, India 	</td>
+			<tr>
+			<tr>
+				<td>2023</td>
+				<td>IAS lecture "Demystifying turbidity currents", Kiel University, Kiel, Germany 	</td>
+			<tr>
+				<td>2023</td>
+				<td>IAS lecture "Demystifying turbidity currents", University of Tasmania, Hobart, Australia</td>
+	  	  	</tr>
+			<tr>
+				<td>2023</td>
+				<td>Lecturer on the Special Lecture Tour of the International Association of Sedimentologist <span style="float:right;">
+				<a href="literature/LectureTourPDF.pdf">More Info</a>  &nbsp &nbsp 
+				</span></td>
+	  	  	</tr>
+			<tr>
+				<td>2023</td>
+				<td>Lecture "Sediment dynamics on the ocean floor", Hokaido Summer School, Saparo, Japan</td>
+	  	  	</tr>
+			<tr>
+				<td>2022</td>
+				<td>Invited Seminar, Turkish Sedimentolgical Research Group, Ankara, Turkey</td>
+	  	  	</tr>
+			<tr>
+				<td>2021</td>
+				<td>Plenary speaker, International Association of Sedimentology, Prague(virtual), Czech Republic</td>
+	  	  	</tr>
+			<tr>
+				<td>2021</td>
+				<td>UK Ocean Science organiser, Frontiers of Science meeting, Royal Society & Chilean Academy of Sciences (virtual)</td>
+	  	  	</tr>
+			<tr>
+				<td>2020</td>
+				<td>Invited seminar “Monitoring turbidity currents” Cambridge University, Cambridge, UK</td>
+	  	  	</tr>
+	  	  	<tr>
+				<td>2019</td>
+				<td>Invited seminar “Monitoring turbidity currents” Nottingham University, Nottingham, UK</td>
+	  	  	</tr>
+			<tr>
+				<td>2019</td>
+				<td>Invited seminar “Monitoring turbidity currents” Freie Universität, Berlin, Germany</td>
+	  	  	</tr>
+	  	  	<tr>
+				<td>2018</td>
+				<td>Keynote on “Monitoring turbidity currents” at INCISE conference, Shenzhen, China</td>
+	  	  	</tr>
+	  	  	<tr>
+				<td>2018</td>
+				<td>Keynote on “Monitoring turbidity currents” at Submarine Mass Movements, Vicotria, Canada</td>
+	  	  	</tr>	
+		  	<tr>
+				<td>2018</td>
+				<td>Keynote on “Monitoring turbidity currents” at GEOBonn, Bonn, Germany</td>
+	  	  	</tr>
+		  	<tr>
+				<td>2017</td>
+				<td>Invited talk on “Monitoring turbidity currents” at JpGU/AGU, Tokyo, Japan</td>
+	  	  	</tr>
+	  	  	<tr>
+				<td>2017</td>
+				<td>Invited contribution to the "Dynamics of Gravity Currents" Workshop, University of California Santa Barbara, Santa Barbara, USA</td>
+	  	  	</tr>
+		  	<tr>
+		  		<td>2017</td>
+				<td>Session chair, “Siliciclastic, volcaniclastic, calciclastic density flows”, IAS, Toulouse, France</td>
+			</tr>
+		  	<tr>
+				<td>2016</td>
+				<td>Keynote, Society for Sedimentary Research, Deep Water Research Session, American Association of Petroleum Geologists, Calgary, Canada</td>
+	  	  	</tr>
+		  	<tr>
+		  		<td>2016</td>
+				<td>Keynote on “Modern sedimentary processes”, Future of Sedimentary Geology, Beijing, China</td>
+			</tr>
+			<tr>
+		  		<td>2016</td>
+				<td>Associate editor of “The Depositional Record” the new open-access publication of the IAS</td>
+			</tr>
+			
+			<tr>
+		  		<td>2016</td>
+				<td>Invited lecture on “Turbidity currents as submarine rivers”, Newcastle University, UK</td>
+			</tr>
+			<tr>
+		  		<td>2014</td>
+				<td>Keynote on “Experimental bedform study”, European Geoscience Union, Vienna, Austria</td>
+			</tr>
+			<tr>
+		  		<td>2014</td>
+				<td>Invited lecture, Tongji Univeristy (Shanghai) & Guangzhou Marine Geological Survey (Guangzhou), China</td>
+			</tr>
+			<tr>
+		  		<td>2014</td>
+				<td>Invited lecture on “Morphodynamics of supercritical turbidity currents”, Leeds University, UK</td>
+			</tr>
+			<tr>
+		  		<td>2014</td>
+				<td>session co-chair, “Modelling of sedimentary processes” session, IAS, Manchester, UK</td>
+			</tr>
+			<tr>
+		  		<td>2013</td>
+				<td>session chair, “Siliciclastic, volcanic clastic and calciclastic turbidity currents”, EGU, Vienna, Austria</td>
+			</tr>
+	  		<tr>
+		  		<td>2012</td>
+				<td>session co-chair, “Physical, numerical and analytical modelling sediment erosion, transport and deposition” session, IAS Schladming, Austria</td>
+			</tr>
+	 		<tr>
+		  		<td>2012</td>
+				<td>Invited lecture, Netherlands Organisation for Applied Research, Utrecht, The Netherlands</td>
+			</tr>
+	  		<tr>
+		  		<td>2009</td>
+				<td>session co-chair, Sediment transport at hydraulic jumps, International Association of Hydraulic Research, Vancouver, Canada</td>
+			</tr>
+				
+		</table>
+	
+			<br>
+		       <b><font color="white"> OUTREACH </font></b>
+			<br>
+			<br>
+			<div>
+			<table>
+			  <col width="5%">
+			  <col width="95%">
+				<tr>
+					<td>2024</td>
+					<td>New York Times  <a href="https://www.nytimes.com/interactive/2024/11/30/world/africa/subsea-cables.html"> "Undersea Surgeons" </a> 
+				</td>
+				<tr>
+				<tr>
+					<td>2022</td>
+					<td>BBC Ideas Animation  <a href="https://www.bbc.co.uk/ideas/videos/the-secrets-of-the-deep-ocean/p0c8gybb"> "The secrets of the deep ocean" </a> <span style="float:right;">
+				<a href="https://winners.webbyawards.com/winners/video/general-video/sustainability-environment?years=0&sort=0">Webby Award Winner 2023</a>  &nbsp &nbsp 
+				</span>
+				</td>
+				<tr>
+					<td>2019</td>
+					<td>Article in Trouw (Dutch national newspaper) <a href="https://www.trouw.nl/wetenschap/mysterieuze-troebelingsstromen-opgehelderd~bd0eeb51/"> "Mysterieuze troebelingsstromen opgehelderd" </a>
+				</td>
+				</tr>
+				<tr>
+				<tr>
+					<td>2019</td>
+					<td>EOS feature article <a href="https://eos.org/features/mud-on-the-move"> "Mud on the move" </a>
+				</td>
+				</tr>
+				<tr>
+					<td>2018</td>
+					<td>ScienceDaily article <a href="https://www.sciencedaily.com/releases/2018/10/181005141908.htm"> "Turbidity currents are not just flows" </a>
+				</td>
+				</tr>  	
+				<tr>
+					<td>2017</td>
+					<td>BBC Future article <a href="https://www.bbc.com/future/story/20170706-the-mystery-of-the-massive-deep-sea-rivers"> "The giant undersea rivers we know very little about" </a>
+				</td>
+				</tr>
+				<tr>
+					<td>2017</td>
+					<td>Geology Resreach Focus article <a href="https://pubs.geoscienceworld.org/gsa/geology/article/45/4/383-384/195498"> "Submarine Canyons,: A brief review looking forward" </a>
+				</tr>
+				<tr>
+					<td>2016</td>
+					<td>Benthic Event Detectors on diplay in British Science Museum (pictures below)
+				</tr>
+				<tr>
+					<td>2016</td>
+					<td>MBARI article <a href="https://www.mbari.org/science/seafloor-processes/geological-changes/coordinated-canyon-experiment/"> "Coordinated Canyon Experiment" </a>
+				</td>
+				<tr>
+					<td>2009</td>
+					<td>Lecture at the Natural history museum, The Hague, The Netherlands</td>
+				</tr>
+				<tr>
+					<td>2009</td>
+					<td>Geobrief article <a href="literature/Cartigny2009GEObrief.pdf"> "Troebelings stromen door onderzeese canyons" </a>
+				</td>
+				<tr>	
+			</table>	
+		</div>
+		<br>
+		<div>
+		
+					<img src="images/D171004.jpeg" width="300">
+					<img src="images/D170992.jpeg" width="300" >	
+		</div>
+			<br>
+		       <b><font color="white"> RESEARCH CRUISES </font></b>
+			<br>
+			<br>	    
+		<table>
+	  	  <col width="5%">
+	  	  <col width="95%">
+			<tr>
+		  		<td>2024</td>
+				<td>Sampling of turbidity currents in the Congo Canyon (6 weeks)
+			</td>  	
+	 		<tr>
+			<tr>
+	  	  	<tr>
+		  		<td>2022</td>
+				<td>Direct observations of submarine landslides on Canadian deltas (4 weeks)
+			</td>  	
+	 		<tr>
+			<tr>
+		  		<td>2018</td>
+				<td>Direct observations of turbidity currents on Canadian deltas (2 x 2 weeks)
+			</td>  	
+	 		<tr>
+		  		<td>2016</td>
+				<td>Direct observations of turbidity currents on Canadian deltas (2 x 2 weeks)
+			</td>
+			</tr>
+	  		<tr>
+		  		<td>2016</td>
+				<td>Climate change triggered turbidity currents, Norway/Greenland basin (5 weeks)  </td>
+			</tr>
+			<tr>
+		  		<td>2015</td>
+				<td>Dredger-induced turbidity currents in a Dutch estuary (2 weeks)</td>
+			</tr>
+			<tr>
+		  		<td>2014</td>
+				<td>Direct observations of turbidity currents on Canadian deltas (2 weeks)
+			</td>
+			<tr>
+		  		<td>2014</td>
+				<td>Variability of grounding-line proximal facies, Antarctica (5 weeks)</td>
+			</tr>
+			<tr>
+		  		<td>2013</td>
+				<td>Turbidity currents in the Agadir Canyon, offshore Morocco, (4 weeks)</td>
+			</tr>		
+		</table>
+		</div>
+	</div>
+</body>
+
+</html>

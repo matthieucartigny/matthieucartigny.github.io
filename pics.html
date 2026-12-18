@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta name="robots" content="INDEX,FOLLOW" />
+	<meta name="description" content="webpage of Matthieu Cartigny" />
+	<title>sedimorph | homepage of Matthieu Cartigny</title>
+	<link href="css/styles.css" rel="stylesheet" type="text/css" media="screen">
+	<meta charset="utf-8">
+	<script src="js/slider.js"></script>
+	<script language="javascript">
+			if(document.images) {
+				overbut = new Array(); //definieren van plaatjes fotoos
+				outbut = new Array();
+				for(var i=1;i<=4;i++){
+					overbut[i]=new Image();
+					outbut[i]= new Image();
+					}
+
+				overbut[1].src="images/homeover.png";
+				outbut[1].src="images/home.png";
+
+				overbut[2].src="images/publicationsover.png";
+				outbut[2].src="images/publications.png";
+
+				overbut[3].src="images/cvover.png";
+				outbut[3].src="images/cv.png";
+				
+				overbut[4].src="images/photosover.png";
+				outbut[4].src="images/photos.png";
+			}
+
+			function OnButton(i) {
+				if(document.images) {
+					document.images["knop"+i].src=overbut[i].src;}
+			}
+
+			function OffButton(i) {
+				if(document.images){ 
+ 					document.images["knop"+i].src=outbut[i].src;}
+			}
+	</script>
+</head>
+
+<body>
+
+
+	<div id="wrapper">
+		<div id="top">
+			<img id="logo" src="images/Logo2.png" >
+			<img id="homepage" src="images/photos.png" >
+			<div id="navbar">
+				
+				<ul id="navbarlist">
+					<li><a href="index.html" ONMOUSEOVER="OnButton('1')" ONMOUSEOUT="OffButton('1')"> <img src="images/home.png" name="knop1" border="0"></a></li>
+					<li><a href="publications.html" ONMOUSEOVER="OnButton('2')" ONMOUSEOUT="OffButton('2')"> <img src="images/publications.png" name="knop2" border="0"></a></li>
+					<li><a href="cv.html" ONMOUSEOVER="OnButton('3')" ONMOUSEOUT="OffButton('3')"> <img src="images/cv.png" name="knop3" border="0"></a></li>
+					<li><a href="pics.html" ONMOUSEOVER="OnButton('4')" ONMOUSEOUT="OffButton('4')"> <img src="images/photos.png" name="knop4" border="0"></a></li>					
+<!--					<li> <a href="projects.html">  pictures </a></li>
+					<li> <a href="cv.html">  movies </a></li>
+					<li> <a href="pictures.html">  pictures </a></li>			
+-->				</ul>
+			</div>
+		</div> 
+		<div id="imageslider2">
+	  		<div id="container">
+				<div class="controller" id="prev2"></div>
+					<div id="slider2">
+						<img src="images/pics/Antarctic2014r.jpg" width="960" height="300" alt="">
+						<img src="images/pics/Morocco2016r.jpg" width="960" height="300" alt="">
+						<img src="images/pics/Mexico2014r.jpg" width="960" height="300" alt="">
+						<img src="images/pics/Bute2014r.jpg" width="960" height="300" alt="">
+						<img src="images/pics/Oman2015r.jpg" width="960" height="300" alt="">
+										
+											</div>
+				<div class="controller" id="next2"></div>
+	  		</div>
+	  		<div id="tansbar">
+  				<img src="images/transparentstrip960.png">
+  			</div>
+		</div>
+		<div id="container9">
+			<br>
+			<a href="https://matthieucartigny.smugmug.com/Marocco-2016/"> <img src="images/pics/Morocco2016.jpg" width="470"> </a>
+			<a href="https://matthieucartigny.smugmug.com/Oman-2015/"> <img src="images/pics/Oman2015.jpg" width="470"> </a>			 
+			<a href="https://matthieucartigny.smugmug.com/Antarctica/"> <img src="images/pics/Antarctic2014.jpg" width="470"> </a>
+			<a href="https://matthieucartigny.smugmug.com/Mexico-2014/"> <img src="images/pics/Mexico2014.jpg" width="470"> </a> 
+			<a href="https://matthieucartigny.smugmug.com/Squamish/"> <img src="images/pics/Bute2014.jpg" width="470"> </a>  
+			
+			
+			
+
+		</div>
+		
+	  	
+	</div>
+</body>
+
+</html>
